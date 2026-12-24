@@ -7,9 +7,13 @@ authors:
 license: MIT
 repository-code: "https://github.com/gavin-ho1/soteria"
 preferred-citation:
-  type: article
+  type: conference-paper
   title: "SOTERIA: Video-based Seizure Prediction"
   authors:
     - family-names: Ho
       given-names: Gavin
+  collection-title: "2026 11th International Conference on Intelligent Informatics and Biomedical Sciences (ICIIBMS)"
+  publisher:
+    name: "IEEE"
+  doi: "10.1109/ICIIBMS70799.2026.11842101"
   year: 2026
