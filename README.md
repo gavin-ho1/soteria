@@ -2,9 +2,9 @@
 
 <!-- Badges -->
 <p align="center">
-  <!--<a href="http://www.iciibms.org/"><img alt="ICIIBMS 2026" src="https://img.shields.io/badge/ICIIBMS_2026-00629B?style=for-the-badge&logo=ieee&logoColor=white&logoSize=auto" /></a>-->
+<a href="https://doi.org/10.1109/ICIIBMS70799.2026.11842101"><img alt="IEEE Xplore Paper" src="https://img.shields.io/badge/ICIIBMS_2026-Paper-555?style=for-the-badge&logo=ieee&logoColor=white&logoSize=auto&labelColor=00629B" /></a><br>
   <!--<a href="https://arxiv.org/abs/YOUR_PAPER_ID"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" /></a>-->
-  <a href="https://gavin-ho1.github.io/soteria/paper.pdf"><img alt="Paper" src="https://img.shields.io/badge/Paper-PDF-B31B1B?style=for-the-badge&logo=googledocs&logoColor=white" /></a>
+  <!-- <a href="https://gavin-ho1.github.io/soteria/paper.pdf"><img alt="Paper" src="https://img.shields.io/badge/Paper-PDF-B31B1B?style=for-the-badge&logo=googledocs&logoColor=white" /></a> -->
   <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img alt="PyTorch 2.2+" src="https://img.shields.io/badge/PyTorch-2.2%2B-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
   <a href="LICENSE"><img alt="License: MIT" src="https://custom-icon-badges.demolab.com/badge/License-MIT-green?style=for-the-badge&logo=law&logoColor=white" /></a>
@@ -25,7 +25,7 @@ Most video-based seizure work targets detection: retrospectively judging whether
 - The LRU and the HMM recurse strictly forward.
 - The decision clock advances independently of the eventual outcome.
 
-SOTERIA combines frozen spatiotemporal appearance embeddings  with a causal Linear Recurrent Unit (LRU) backbone and a forward-only hidden Markov model (HMM) alarm decoder that turns a noisy per-token risk stream into a single alarm decision. Evaluated on patient-disjoint 10-fold cross-validation over 15 seeds (210 recordings, 67 patients), SOTERIA anticipates clonic onset in 83.5% of onset-positive recordings, with a median 29-second warning among alarmed positives. Its mean rolling peak-risk ROC-AUC of 0.759 is the highest of the five backbones compared (LRU, causal Transformer, TCN, LSTM, and GRU) under the same training stack.
+SOTERIA combines frozen spatiotemporal appearance embeddings with a causal Linear Recurrent Unit (LRU) backbone and a forward-only hidden Markov model (HMM) alarm decoder that turns a noisy per-token risk stream into a single alarm decision. Evaluated on patient-disjoint 10-fold cross-validation over 15 seeds (210 recordings, 67 patients), SOTERIA anticipates clonic onset in 83.5% of onset-positive recordings, with a median 29-second warning among alarmed positives. Its mean rolling peak-risk ROC-AUC of 0.759 is the highest of the five backbones compared (LRU, causal Transformer, TCN, LSTM, and GRU) under the same training stack.
 
 <p align="center">
   <img src="img/pipeline.png"><br>
@@ -225,9 +225,11 @@ soteria/
 If this work helps your research, please cite:
 
 ```bibtex
-@misc{ho2026soteria,
-  title         = {SOTERIA: Video-based Seizure Prediction},
-  author        = {Ho, Gavin},
-  year          = {2026}
+@inproceedings{ho2026soteria,
+  title     = {SOTERIA: Video-based Seizure Prediction},
+  author    = {Ho, Gavin},
+  booktitle = {2026 International Conference on Intelligent Informatics and BioMedical Sciences (ICIIBMS)},
+  year      = {2026},
+  doi       = {10.1109/ICIIBMS70799.2026.11842101}
 }
 ```
