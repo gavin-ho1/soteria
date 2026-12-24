@@ -2,12 +2,70 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SOTERIA: Video-based Seizure Prediction</title>
-  <meta http-equiv="refresh" content="0; url=paper.pdf">
-  <link rel="canonical" href="https://gavin-ho1.github.io/soteria/paper.pdf">
-  <script>location.replace("paper.pdf");</script>
+  <meta name="description" content="SOTERIA is a strictly causal video-based system that anticipates progression toward clonic onset during generalized tonic-clonic seizures. ICIIBMS 2026.">
+  <link rel="canonical" href="https://gavin-ho1.github.io/soteria/">
+
+  <!-- Google Scholar (Highwire Press) metadata -->
+  <meta name="citation_title" content="SOTERIA: Video-based Seizure Prediction">
+  <meta name="citation_author" content="Ho, Gavin">
+  <meta name="citation_author_institution" content="Independent Researcher, Palo Alto, CA, USA">
+  <meta name="citation_author_email" content="gavintyho@gmail.com">
+  <meta name="citation_publication_date" content="2026/11/21">
+  <meta name="citation_conference_title" content="2026 International Conference on Intelligent Informatics and BioMedical Sciences (ICIIBMS)">
+  <meta name="citation_publisher" content="IEEE">
+  <meta name="citation_isbn" content="979-8-3195-4278-6">
+  <meta name="citation_pdf_url" content="https://gavin-ho1.github.io/soteria/paper.pdf">
+  <meta name="citation_abstract_html_url" content="https://gavin-ho1.github.io/soteria/">
+  <meta name="citation_language" content="en">
+  <meta name="citation_keywords" content="seizure prediction; epilepsy; video-based monitoring; causal sequence modeling; rolling prediction; hidden Markov models; linear recurrent unit; computer vision; deep learning">
+
+  <style>
+    :root { --fg: #1a1a1a; --muted: #555; --bg: #fff; --link: #0b57d0; --rule: #ddd; --code: #f5f5f5; }
+    @media (prefers-color-scheme: dark) {
+      :root { --fg: #e8e8e8; --muted: #aaa; --bg: #121212; --link: #8ab4f8; --rule: #333; --code: #1e1e1e; }
+    }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 Georgia, "Times New Roman", serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 16px; }
+    h1 { font-size: 1.9em; line-height: 1.25; margin: 0 0 12px; }
+    h2 { font-size: 1.15em; margin: 32px 0 8px; }
+    .meta { color: var(--muted); margin: 0 0 4px; }
+    .links { margin: 20px 0; }
+    .links a { margin-right: 16px; }
+    a { color: var(--link); }
+    pre { background: var(--code); padding: 12px; overflow-x: auto; font-size: 0.8em; border-radius: 4px; }
+    hr { border: 0; border-top: 1px solid var(--rule); margin: 32px 0; }
+  </style>
 </head>
 <body>
-  <p><a href="paper.pdf">Redirecting to PDF…</a></p>
+<main>
+  <h1>SOTERIA: Video-based Seizure Prediction</h1>
+  <p class="meta">Gavin Ho &middot; Independent Researcher, Palo Alto, CA, USA</p>
+  <p class="meta">2026 International Conference on Intelligent Informatics and BioMedical Sciences (ICIIBMS), Track 3, Okinawa, Japan, Nov. 21&ndash;24, 2026. IEEE.</p>
+
+  <p class="links">
+    <a href="paper.pdf">PDF</a>
+    <a href="https://github.com/gavin-ho1/soteria">Code</a>
+  </p>
+
+  <h2>Abstract</h2>
+  <p>Generalized tonic-clonic seizures (GTCS) carry a serious risk of injury and sudden death, but the current video-based seizure literature is built almost entirely to retrospectively detect seizures already in progress rather than anticipate how they will evolve. We introduce SOTERIA, a strictly causal video-based system that estimates, during an ongoing seizure, progression toward a later annotated clonic onset: it anticipates clonic onset in 83.5% of onset-positive recordings, with a median 29-second warning among alarmed positives. SOTERIA combines frozen spatiotemporal appearance embeddings, a causal linear recurrent unit (LRU), and a forward-only hidden Markov model (HMM) alarm decoder. Every prediction at time <i>t</i> depends only on observations up to <i>t</i>, without access to future frames or the eventual outcome. We evaluate 210 recordings from 67 patients using patient-disjoint 10-fold cross-validation repeated across 15 paired seeds. SOTERIA obtains a rolling peak-risk ROC-AUC mean of 0.759&mdash;higher than those of the causal Transformer, TCN, LSTM, and GRU evaluated under the same stack. Backbone, objective, and decoder ablations then test which parts of the system affect discrimination and which alter the warning&ndash;false-alarm trade-off. These results suggest that non-contact video contains predictive structure for progression toward clonic onset and could extend this kind of forecasting to settings where electrophysiological (EEG) monitoring is impractical.</p>
+
+  <p class="meta"><b>Index Terms</b>&mdash;Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, epilepsy, seizure prediction, video-based monitoring, causal sequence modeling, rolling prediction, hidden Markov models, linear recurrent unit.</p>
+
+  <h2>Citation</h2>
+<pre>@inproceedings{ho2026soteria,
+  author    = {Ho, Gavin},
+  title     = {{SOTERIA}: Video-based Seizure Prediction},
+  booktitle = {2026 International Conference on Intelligent Informatics and BioMedical Sciences (ICIIBMS)},
+  address   = {Okinawa, Japan},
+  publisher = {IEEE},
+  year      = {2026}
+}</pre>
+
+  <hr>
+  <p class="meta">&copy; 2026 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.</p>
+</main>
 </body>
 </html>
